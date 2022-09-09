@@ -1,25 +1,25 @@
-jBehave - среда написания человекопонятных тестов, в которой
+_**jBehave**_ - среда написания человекопонятных тестов, в которой
 
 1. аналитик или тестировщик пишут тест в виде требования
 
-Given 1 apple
-When remove 1 apple
-Then 0 apple left
+`Given 1 apple`
+`When remove 1 apple`
+`Then 0 apple left`
 
 2. разработчик пишет код и связку с человекочитаемым тестом, забирая следующие параметры в тест:
 
-Given '1' apple
-When remove '1' apple
-Then '0' apple left
+`Given '1' apple`
+`When remove '1' apple`
+`Then '0' apple left`
 
 В коде теста 1, 1 и 0 будут подставлены как параметры и тест будет проходить или падать в зависимости от того, какие параметры теста будет подставлять автор теста
 
 3. аналитик или тестировщик увеличивают покрытие теста, добавляя варианты со все более новыми параметрами
 
-Given '0' apple
-When remove '1' apple
-Then exception is thrown
+`Given '0' apple`
+`When remove '1' apple`
+`Then exception is thrown`
 
-Given '10' apple
-When remove '2' apple
-Then '8' apple left
+`Given '10' apple`
+`When remove '2' apple`
+`Then '8' apple left`
